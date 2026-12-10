@@ -11,6 +11,12 @@ function Carrito() {
     const restarCantidad = useCarritoStore((state) => state.restarCantidad);
     const eliminarProducto = useCarritoStore((state) => state.eliminarProducto);
 
+    // Suma el subtotal de cada producto según su cantidad.
+    const total = productos.reduce(
+        (acumulado, producto) => acumulado + producto.precio * producto.cantidad,
+        0
+    );
+
     if (productos.length === 0) {
         return (
         <div className="estado estado--vacio">
@@ -27,6 +33,7 @@ function Carrito() {
     }
 
     return (
+        <>
         <ul className="carrito">
         {productos.map((producto) => (
             <li key={producto.id} className="carrito__item">
@@ -76,6 +83,10 @@ function Carrito() {
             </li>
         ))}
         </ul>
+        <p className="carrito__subtotal" aria-live="polite">
+            <strong>Total del carrito: {formatearPrecio(total)}</strong>
+        </p>
+        </>
     );
     }
 
