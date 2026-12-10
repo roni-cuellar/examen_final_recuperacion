@@ -1,0 +1,107 @@
+
+/* ---------- 1. PALETA---------- */
+:root {
+    --verde-900: #134E4A;
+    --verde-700: #0F766E; /* color principal */
+    --verde-500: #14B8A6;
+    --verde-100: #CCFBF1;
+    --naranja-600: #EA580C; /* color secundario */
+    --naranja-500: #F97316;
+    --ambar-400: #FBBF24;
+    --rojo-600: #DC2626; /* peligro / eliminar */
+    --rojo-100: #FEE2E2;
+    --gris-900: #1F2937; /* texto */
+    --gris-600: #4B5563;
+    --gris-300: #D1D5DB;
+    --gris-100: #F3F4F6; /* fondo */
+    --blanco: #FFFFFF;
+    --sombra: 0 4px 14px #0000001A; /* negro con 10% de opacida */
+    --radio: 12px;
+}
+
+/* - FOOTER -*/
+.footer {
+    background-color: var(--gris-900);
+    color: var(--gris-300);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    }
+
+    .footer a {
+    color: var(--ambar-400);
+    }
+
+    .footer a:hover {
+    color: var(--blanco);
+    }
+
+    .footer__apis {
+    margin-top: 4px;
+    font-size: 0.8rem;
+}
+
+/* --------HEADER ------ */
+.header {
+    background-color: var(--verde-700);
+    color: var(--blanco);
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+    .header__marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    }
+
+    .header__logo {
+    width: 48px;
+    height: 48px;
+    }
+
+    .header__titulo {
+    font-size: 1.5rem;
+    }
+
+    .header__lema {
+    font-size: 0.9rem;
+    color: var(--verde-100);
+    }
+
+    .header__carrito {
+    position: relative;
+    font-size: 1.6rem;
+    background-color: var(--verde-900);
+    border: 2px solid transparent;
+    border-radius: 50%;
+    width: 56px;
+    height: 56px;
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s;
+    }
+
+    /* ESTADO hover: el botón crece y aparece un borde ámbar */
+    .header__carrito:hover {
+    transform: scale(1.08);
+    border-color: var(--ambar-400);
+    }
+
+    /* Burbuja con el numero de productos */
+    .header__burbuja {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background-color: var(--naranja-500);
+    color: var(--blanco);
+    font-size: 0.75rem;
+    font-weight: 700;
+    min-width: 22px;
+    height: 22px;
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    padding: 0 6px;
+}

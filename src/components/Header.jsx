@@ -2,7 +2,7 @@
 import { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 
-import logo from '../assets/logo-fruti-valle.svg';
+import logo from '../assets/logo.png';
 import { useCarritoStore } from '../Store/UseCarritoStore.js';
 
 
@@ -15,7 +15,7 @@ import { useCarritoStore } from '../Store/UseCarritoStore.js';
 
     useEffect(() => {
         document.title =
-        totalUnidades > 0 ? `(${totalUnidades}) Fruti Valle` : 'Fruti Valle';
+        totalUnidades > 0 ? `(${totalUnidades}) TecnoValle` : 'TecnoValle';
     }, [totalUnidades]);
 
     return (
