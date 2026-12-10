@@ -209,3 +209,49 @@
     outline: 3px solid var(--ambar-400);
     outline-offset: 2px;
 }
+
+
+/*------inicio--------*/
+        .inicio {
+        text-align: center;
+        }
+
+        .inicio__titulo {
+        font-size: 2rem;
+        color: var(--verde-700);
+        }
+
+        .inicio__texto {
+        color: var(--gris-600);
+        max-width: 600px;
+        margin: 8px auto 24px;
+        }
+
+        .inicio__tarjetas {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 24px;
+        }
+
+        .tarjeta-inicio {
+        background-color: var(--blanco);
+        border-radius: var(--radio);
+        box-shadow: var(--sombra);
+        overflow: hidden;
+        padding-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        }
+
+        .tarjeta-inicio img {
+        height: 140px;
+        width: 100%;
+        object-fit: cover;
+        }
+
+        .tarjeta-inicio p {
+        color: var(--gris-600);
+        padding: 0 16px;
+        }

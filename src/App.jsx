@@ -1,6 +1,7 @@
 import Footer from "./components/Footer"
 import Header from "./components/Header"
 import Navbar from "./components/Navbar"
+import Inicio from "./pages/Inicio"
 
 
 function App() {
@@ -9,7 +10,7 @@ function App() {
     <>
       <Header/>
       <Navbar/>
-      <h1>prueba main</h1>
+      <Inicio/>
       <Footer/>
     </>
   )
