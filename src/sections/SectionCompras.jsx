@@ -1,6 +1,6 @@
 import { NavLink, Outlet } from 'react-router-dom';
 
-import banner from '../assets/banner-compras.svg';
+import banner from '../assets/banner-compras.png';
 import { useCarritoStore } from '../store/UseCarritoStore';
 
 function SectionCompras() {
