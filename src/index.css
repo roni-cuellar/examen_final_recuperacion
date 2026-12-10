@@ -149,4 +149,63 @@
     background-color: var(--ambar-400);
     color: var(--gris-900);
 }
+/*------botones---------------*/
+    .btn {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    }
 
+    .btn--primario {
+    background-color: var(--verde-700);
+    color: var(--blanco);
+    }
+
+    .btn--primario:hover {
+    background-color: var(--verde-900);
+    }
+
+    .btn--secundario {
+    background-color: var(--naranja-500);
+    color: var(--blanco);
+    }
+
+    .btn--secundario:hover {
+    background-color: var(--naranja-600);
+    }
+
+    .btn--peligro {
+    background-color: var(--rojo-100);
+    color: var(--rojo-600);
+    }
+
+    .btn--peligro:hover {
+    background-color: var(--rojo-600);
+    color: var(--blanco);
+    }
+
+    /* ESTADO active: efecto de "presionado" */
+    .btn:active {
+    transform: scale(0.97);
+    }
+
+    /* ESTADO disabled: botón apagado y sin interacción */
+    .btn:disabled {
+    background-color: var(--gris-300);
+    color: var(--gris-600);
+    cursor: not-allowed;
+    transform: none;
+    }
+
+    /* ESTADO focus-visible: accesibilidad con teclado (Tab) */
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+    outline: 3px solid var(--ambar-400);
+    outline-offset: 2px;
+}
